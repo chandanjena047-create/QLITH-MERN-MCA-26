@@ -1,5 +1,5 @@
-h5{
-    border: 1px solid rgb(223, 211, 209);
-    background-color: rgb(168, 25, 120);
+div{
+    border: 6px solid salmon;
+    background-color: blue ;
     font-size: 30px;
 }
